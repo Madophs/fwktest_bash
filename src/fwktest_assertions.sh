@@ -124,6 +124,6 @@ function fwktest_assert_array_contains() {
 function fwktest_assert_not_array_contains() {
     local -n __arr=${1}
     local __val=${2}
-    fwktest_eval --eval 'fwktest_helper_array_not_contains __arr "${val}"' \
+    fwktest_eval --eval 'fwktest_helper_array_not_contains __arr "${__val}"' \
         || fwktest_print fail "Failed to assert that array '${__YELLOW}${!__arr}${__BLK}' not contains '${__YELLOW}${__val}${__BLK}'."
 }
