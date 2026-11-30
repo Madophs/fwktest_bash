@@ -40,7 +40,7 @@ function fwktest_evaluate() {
 
         # Grep all test functions
         local -a __test_funcs=()
-        mapfile -t __test_funcs < <(grep -o -E '^(function test_|test_)[a-zA-Z_0-9]+[[:space:]]*\(\)' "${__test_file}" |
+        mapfile -t __test_funcs < <(grep -o -E '^(function test_|test_)[a-zA-Z_0-9\.]+[[:space:]]*\(\)' "${__test_file}" |
                                     sed -e 's/()//g' -e 's/^function *//g')
         if (( ${#__test_funcs[@]} <= 0 ))
         then

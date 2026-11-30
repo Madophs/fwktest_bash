@@ -59,3 +59,7 @@ function test_function_new_line   ()
 {
     fwktest_assert_string_equals "${FUNCNAME[0]}" "test_function_new_line"
 }
+
+function test_function_bash_5.3() {
+    fwktest_assert_string_equals "${BASH_VERSINFO:0:3}" "5.3"
+}
